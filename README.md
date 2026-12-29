@@ -35,7 +35,7 @@ Each level works without the next one.
 
 ## Install
 
-1. Download **[card-lister.zip](https://github.com/orangejoe3000/sports-card-lister/releases/latest/download/card-lister.zip)**. Don't unzip it.
+1. Download **[card-lister.zip](https://github.com/orangejoe3000/sports-card-lister/raw/main/card-lister.zip)**. Don't unzip it.
 2. In Claude, open **Plugins** (claude.ai/plugins), choose **Add**, then **Upload plugin**, and pick the zip. If your Claude shows **Customize** instead, use Customize > Skills > Upload skill.
 3. Make sure **Code execution and file creation** is on in Settings > Capabilities.
 4. Start a new chat and say: **set up the card lister**
