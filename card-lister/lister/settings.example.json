@@ -1,0 +1,28 @@
+{
+  "store": {
+    "name": "My Card Shop",
+    "ebayUsername": "",
+    "tagline": "Thanks for looking!",
+    "accentColor": "#1F4E79"
+  },
+  "itemLocation": "",
+  "postalCode": "",
+  "maxCardsPerRun": 10,
+  "comps": { "source": "" },
+  "pricing": {
+    "floor": 1.99,
+    "bestOfferFrom": 10.00,
+    "autoAcceptPct": 0.95,
+    "autoDeclinePct": 0.82
+  },
+  "shipping": {
+    "handlingDays": 1,
+    "envelope": { "enabled": true, "buyerPays": 0.00, "yourCost": 1.07, "maxPrice": 19.99 },
+    "mailer": { "buyerPays": 5.50, "yourCost": 5.25 },
+    "combinedRuleName": ""
+  },
+  "returns": { "accepted": true, "days": 30, "paidBy": "BUYER" },
+  "fees": { "percent": 0.1325, "perOrderSmall": 0.30, "perOrder": 0.40 },
+  "tracker": { "enabled": false, "spreadsheetId": "", "tab": "Cards", "lastRow": 1001 },
+  "photos": { "watchFolder": "" }
+}

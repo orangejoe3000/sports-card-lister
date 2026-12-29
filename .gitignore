@@ -1,0 +1,10 @@
+private/
+settings.json
+batches/
+results.json
+store-policies.html
+paste-address-here.txt
+__pycache__/
+*.pyc
+.DS_Store
+card-lister.zip

@@ -1,0 +1,21 @@
+CARD LISTER
+
+1. Put this folder at Documents/Card Lister.
+2. Copy settings.example.json to settings.json and fill it in, or ask Claude: "set up the card lister".
+3. Open PowerShell (Windows) and run:
+
+     cd "$HOME\Documents\Card Lister"
+     python card_lister.py setup
+
+   Mac: open Terminal and run:
+
+     cd ~/Documents/"Card Lister"
+     python3 card_lister.py setup
+
+4. After you approve a batch on the review sheet:
+
+     python card_lister.py post BATCH-NAME
+
+Nothing goes live until you type LIST.
+
+The "private" folder holds your eBay keys and sign-in. Never share it.

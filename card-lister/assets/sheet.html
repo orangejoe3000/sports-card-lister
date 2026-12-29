@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{STORE}} card review {{DATE}}</title>
+<style>
+:root{--bg:#f5f6f8;--panel:#fff;--ink:#1c2126;--muted:#5b6570;--line:#d5dae0;--accent:#1f4e79;--on:#fff;--ok:#1b7a43;--warn:#9a3b00}
+@media (prefers-color-scheme:dark){:root{--bg:#14181c;--panel:#1d2329;--ink:#eceff2;--muted:#a5afb9;--line:#39424b;--accent:#8fc1ee;--on:#10151a;--ok:#6fd39a;--warn:#ffb27a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 48px}h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:0 0 6px;line-height:1.3}a{color:var(--accent)}
+.muted{color:var(--muted);font-size:14px;margin:0 0 8px}.warn{color:var(--warn);margin:0 0 8px}.warn:empty{display:none}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0;display:grid;grid-template-columns:300px 1fr;gap:20px}
+.card[data-review=approved]{border-color:var(--ok);box-shadow:0 0 0 1px var(--ok)}.card[data-review=skip]{opacity:.55}
+.pics{display:flex;gap:8px;align-items:flex-start}.pics img{width:calc(50% - 4px);height:auto;border-radius:6px}.body{min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.wide{grid-column:1/-1}.grid .muted{margin:0}
+label{display:block;font-weight:600;font-size:14px}label a{font-weight:400;margin-left:8px}
+input,select,textarea{display:block;width:100%;margin-top:4px;padding:10px;font:inherit;font-weight:400;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+textarea{font:13px/1.4 ui-monospace,Consolas,monospace}.review{max-width:240px;margin:0 0 12px}
+button{padding:10px 16px;margin:8px 8px 8px 0;font:inherit;font-weight:600;color:var(--on);background:var(--accent);border:0;border-radius:8px;cursor:pointer}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+details{border-top:1px solid var(--line);padding:8px 0}summary{cursor:pointer;font-weight:600}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.preview{background:#fff;color:#1f2124;padding:12px;border-radius:8px;overflow-x:auto;margin:8px 0}.checks .ok{color:var(--ok)}.checks .bad{color:var(--warn);font-weight:600}
+.finish{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+@media (max-width:760px){.card{grid-template-columns:1fr}.pics img{max-width:180px}}
+</style></head><body><main>
+<h1>{{STORE}}: {{COUNT}} to review</h1><p class="muted">{{DATE}}. Nothing is listed until you approve it here and then post it.</p>
+{{CHECKLIST}}
+{{SECTIONS}}
+<div class="finish"><h2>Finish</h2><p id="cl-status" role="status"></p><button id="cl-submit" type="button">Submit</button><button id="cl-copy" type="button">Copy approved cards</button>
+<div id="cl-log"></div><label id="cl-manual" hidden>Copy this and paste it to Claude<textarea id="cl-rows" rows="8" readonly></textarea></label></div>
+</main>
+<script type="application/json" id="cl-batch">{{BATCH}}</script>
+<script>{{SCRIPT}}</script>
+</body></html>
